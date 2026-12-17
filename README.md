@@ -1,6 +1,6 @@
-# Tử Vi — sách luận giải và phần mềm luận giải vận trình (kho riêng tư)
+# Tử Vi — sách luận giải và phần mềm luận giải vận trình
 
-Kho chứa toàn bộ hồ sơ dự án. **Chứa dữ liệu sinh cá nhân: giữ ở chế độ riêng tư.**
+Kho công khai chứa toàn bộ hồ sơ dự án, gồm cả dữ liệu sinh và lá số của đương số (công khai theo quyết định của chủ kho). Nội dung huyền học chỉ để tham khảo, không khẳng định sự kiện chắc chắn xảy ra.
 
 | Thư mục / file | Nội dung |
 |---|---|
