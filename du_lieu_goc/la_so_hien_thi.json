@@ -1,0 +1,717 @@
+{
+ "_ghi_chu": "Dữ liệu hiển thị cho sơ đồ lá số. Sinh tự động từ bảng 3.3 Phần I (đã kiểm toán) và đối chiếu từng cung với Tu_vi_du_lieu_goc.json. Không sửa tay.",
+ "thong_tin_chung": [
+  [
+   "Dương lịch",
+   "25/10/1998"
+  ],
+  [
+   "Âm lịch",
+   "6/9 năm Mậu Dần"
+  ],
+  [
+   "Giờ sinh",
+   "Giờ Mão (sau 05:00)"
+  ],
+  [
+   "Tứ trụ",
+   "Năm Mậu Dần · tháng Nhâm Tuất · ngày Ất Tỵ · giờ Kỷ Mão"
+  ],
+  [
+   "Giới tính",
+   "Nam, dương nam"
+  ],
+  [
+   "Bản mệnh",
+   "Thành Đầu Thổ"
+  ],
+  [
+   "Cục",
+   "Hỏa lục cục (Cục sinh Mệnh)"
+  ],
+  [
+   "Mệnh · Thân",
+   "Mệnh ở Mùi · Thân cư Thiên Di (Sửu)"
+  ],
+  [
+   "Mệnh chủ · Thân chủ",
+   "Vũ Khúc · Thiên Lương"
+  ],
+  [
+   "Âm dương",
+   "Âm dương nghịch lý"
+  ],
+  [
+   "Tuần · Triệt",
+   "Tuần ở Thân, Dậu · Triệt ở Tý, Sửu"
+  ],
+  [
+   "Hệ an sao",
+   "Nam phái Việt Nam"
+  ]
+ ],
+ "cung": {
+  "Mùi": {
+   "cung": "Mệnh",
+   "can_chi": "Kỷ Mùi",
+   "chinh_tinh": [
+    {
+     "ten": "Thiên Lương",
+     "do_sang": "Đ",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [],
+   "sat_tinh": [],
+   "phu_tinh": [
+    {
+     "ten": "Văn Xương",
+     "do_sang": "Đ",
+     "tu_tra": false
+    },
+    {
+     "ten": "Văn Khúc",
+     "do_sang": "Đ",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Việt",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thanh Long",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Hỉ",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Nguyệt Đức",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Tử Phù",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Suy",
+   "tuan_triet": "",
+   "la_than": false,
+   "la_menh": true
+  },
+  "Thân": {
+   "cung": "Phụ Mẫu",
+   "can_chi": "Canh Thân",
+   "chinh_tinh": [
+    {
+     "ten": "Thất Sát",
+     "do_sang": "M",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [],
+   "sat_tinh": [
+    {
+     "ten": "Địa Không",
+     "do_sang": "Đ",
+     "tu_tra": false
+    }
+   ],
+   "phu_tinh": [
+    {
+     "ten": "Thiên Mã",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Phượng Các",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Văn Tinh",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Giải Thần",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Tiểu Hao",
+     "do_sang": "Đ",
+     "tu_tra": false
+    },
+    {
+     "ten": "Tuế Phá",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Hư",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Bệnh",
+   "tuan_triet": "Tuần",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Dậu": {
+   "cung": "Phúc Đức",
+   "can_chi": "Tân Dậu",
+   "chinh_tinh": [
+    {
+     "ten": "Thiên Đồng",
+     "do_sang": "H",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [],
+   "sat_tinh": [],
+   "phu_tinh": [
+    {
+     "ten": "Tướng Quân",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Long Đức",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Tài",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Đẩu Quân",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Y",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thai Phụ",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Bát Tọa",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Phá Toái",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Riêu",
+     "do_sang": "Đ",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Tử",
+   "tuan_triet": "Tuần",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Tuất": {
+   "cung": "Điền Trạch",
+   "can_chi": "Nhâm Tuất",
+   "chinh_tinh": [
+    {
+     "ten": "Vũ Khúc",
+     "do_sang": "M",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [],
+   "sat_tinh": [],
+   "phu_tinh": [
+    {
+     "ten": "Đường Phù",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Tấu Thư",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Hoa Cái",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Bạch Hổ",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Địa Võng",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Mộ",
+   "tuan_triet": "",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Hợi": {
+   "cung": "Quan Lộc",
+   "can_chi": "Quý Hợi",
+   "chinh_tinh": [
+    {
+     "ten": "Thái Dương",
+     "do_sang": "H",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [],
+   "sat_tinh": [],
+   "phu_tinh": [
+    {
+     "ten": "Phúc Đức",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Đức",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Ân Quang",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Phi Liêm",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Kiếp Sát",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Tuyệt",
+   "tuan_triet": "",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Tý": {
+   "cung": "Nô Bộc",
+   "can_chi": "Giáp Tý",
+   "chinh_tinh": [
+    {
+     "ten": "Phá Quân",
+     "do_sang": "M",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [],
+   "sat_tinh": [
+    {
+     "ten": "Linh Tinh",
+     "do_sang": "H",
+     "tu_tra": true
+    }
+   ],
+   "phu_tinh": [
+    {
+     "ten": "Tả Phù",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Hỉ Thần",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Điếu Khách",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Thương",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Thai",
+   "tuan_triet": "Triệt",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Sửu": {
+   "cung": "Thiên Di",
+   "can_chi": "Ất Sửu",
+   "chinh_tinh": [
+    {
+     "ten": "Thiên Cơ",
+     "do_sang": "Đ",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [
+    {
+     "ten": "Hóa Kỵ",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "sat_tinh": [],
+   "phu_tinh": [
+    {
+     "ten": "Thiên Khôi",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Quốc Ấn",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Trực Phù",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Hồng Loan",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Bệnh Phù",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Quả Tú",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Dưỡng",
+   "tuan_triet": "Triệt",
+   "la_than": true,
+   "la_menh": false
+  },
+  "Dần": {
+   "cung": "Tật Ách",
+   "can_chi": "Giáp Dần",
+   "chinh_tinh": [
+    {
+     "ten": "Tử Vi",
+     "do_sang": "M",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Phủ",
+     "do_sang": "M",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [
+    {
+     "ten": "Hóa Khoa",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "sat_tinh": [
+    {
+     "ten": "Địa Kiếp",
+     "do_sang": "Đ",
+     "tu_tra": false
+    }
+   ],
+   "phu_tinh": [
+    {
+     "ten": "Hữu Bật",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Đại Hao",
+     "do_sang": "Đ",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thái Tuế",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Sứ",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Tràng Sinh",
+   "tuan_triet": "",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Mão": {
+   "cung": "Tài Bạch",
+   "can_chi": "Ất Mão",
+   "chinh_tinh": [
+    {
+     "ten": "Thái Âm",
+     "do_sang": "H",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [
+    {
+     "ten": "Hóa Quyền",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "sat_tinh": [],
+   "phu_tinh": [
+    {
+     "ten": "Thiên Quan",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Phúc",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Quý",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Thọ",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Địa Giải",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Đào Hoa",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiếu Dương",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Phục Binh",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Không",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Mộc Dục",
+   "tuan_triet": "",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Thìn": {
+   "cung": "Tử Tức",
+   "can_chi": "Bính Thìn",
+   "chinh_tinh": [
+    {
+     "ten": "Tham Lang",
+     "do_sang": "V",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [
+    {
+     "ten": "Hóa Lộc",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "sat_tinh": [
+    {
+     "ten": "Hỏa Tinh",
+     "do_sang": "Đ",
+     "tu_tra": false
+    },
+    {
+     "ten": "Đà La",
+     "do_sang": "Đ",
+     "tu_tra": false
+    }
+   ],
+   "phu_tinh": [
+    {
+     "ten": "Thiên Giải",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Quan Phủ",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Tang Môn",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Khốc",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên La",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Quan Đới",
+   "tuan_triet": "",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Tỵ": {
+   "cung": "Phu Thê",
+   "can_chi": "Đinh Tỵ",
+   "chinh_tinh": [
+    {
+     "ten": "Cự Môn",
+     "do_sang": "H",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [],
+   "sat_tinh": [],
+   "phu_tinh": [
+    {
+     "ten": "Lộc Tồn",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Bác Sĩ",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiếu Âm",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Phong Cáo",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Tam Thai",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Lưu Hà",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Cô Thần",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Hình",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Lâm Quan",
+   "tuan_triet": "",
+   "la_than": false,
+   "la_menh": false
+  },
+  "Ngọ": {
+   "cung": "Huynh Đệ",
+   "can_chi": "Mậu Ngọ",
+   "chinh_tinh": [
+    {
+     "ten": "Liêm Trinh",
+     "do_sang": "V",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Tướng",
+     "do_sang": "V",
+     "tu_tra": false
+    }
+   ],
+   "tu_hoa": [],
+   "sat_tinh": [
+    {
+     "ten": "Kình Dương",
+     "do_sang": "H",
+     "tu_tra": false
+    }
+   ],
+   "phu_tinh": [
+    {
+     "ten": "Lực Sĩ",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Thiên Trù",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Long Trì",
+     "do_sang": "",
+     "tu_tra": false
+    },
+    {
+     "ten": "Quan Phù",
+     "do_sang": "",
+     "tu_tra": false
+    }
+   ],
+   "trang_sinh": "Đế Vượng",
+   "tuan_triet": "",
+   "la_than": false,
+   "la_menh": false
+  }
+ }
+}

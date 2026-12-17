@@ -1,0 +1,19 @@
+{
+  "dau_trang": "Phần mềm luận giải vận trình — Báo cáo khảo sát mã nguồn mở (bản 1)",
+  "bia": {
+    "dong_tren": "LUẬN GIẢI VẬN TRÌNH CÁ NHÂN",
+    "nhan_phan": "Giai đoạn",
+    "ten_sach": "BÁO CÁO KHẢO SÁT",
+    "phu_de": "MÃ NGUỒN MỞ",
+    "dong_gioi_thieu": "Đánh giá thư viện lịch pháp, Tử Vi, Bát Tự, Kinh Dịch, Lục Hào, Kỳ Môn, Phong Thủy",
+    "phan_so": "GIAI ĐOẠN 1–2",
+    "phan_ten": "Khảo sát và đánh giá",
+    "phan_hien_tai": "1–2",
+    "cac_phan": [["1–2","Khảo sát và đánh giá mã nguồn mở"],["3","Kiến trúc và lựa chọn công nghệ"],["4","Bộ kiểm thử đối chiếu"],["5","Tích hợp thư viện"],["6","Giao diện và quản lý dữ liệu"],["7","Xuất báo cáo"]],
+    "nhan_tac_gia": "LẬP BỞI",
+    "tac_gia": "Claude (trợ lý AI, Anthropic)",
+    "tac_gia_phu": "Bản trình duyệt — chưa cài đặt, chưa chạy thư viện nào",
+    "phien_ban": "Bản 1 · 17/12/2026",
+    "canh_bao": "Báo cáo đánh giá độ đúng của phép tính theo quy tắc, không đánh giá khả năng dự đoán sự kiện thực tế."
+  }
+}

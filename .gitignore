@@ -1,0 +1,5 @@
+# thư viện cài tự động, tạo lại bằng npm install
+node_modules/
+# file khóa tạm của Word
+~$*
+*.tmp
