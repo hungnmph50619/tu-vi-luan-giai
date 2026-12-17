@@ -7,8 +7,8 @@
   <article class="panel export-panel"><div class="panel-heading"><div><span class="eyebrow">TẠO TỆP</span><h3>Chọn định dạng và quyền riêng tư</h3></div></div>
     <form method="post" class="form-stack">
       <label>Định dạng<select name="dinh_dang"><option value="json">JSON — dữ liệu có cấu trúc</option><option value="md">Markdown — dễ đọc, dán vào AI</option></select></label>
-      <label>Mức riêng tư<select name="rieng_tu"><option value="an_danh">Bản ẩn danh — loại ngày dương lịch và thông tin trực tiếp</option><option value="day_du">Bản đầy đủ — giữ nguyên dữ liệu nguồn</option></select></label>
-      <div class="privacy-note"><strong>Lưu ý về bản ẩn danh</strong><p>Bản ẩn danh giảm thông tin nhận diện trực tiếp nhưng lá số và tứ trụ vẫn có thể giúp suy ngược ngày sinh. Không coi đây là ẩn danh tuyệt đối.</p></div>
+      <label>Mức riêng tư<select name="rieng_tu"><option value="an_danh">Bản ẩn danh — loại ngày dương lịch, âm lịch, giờ sinh, tứ trụ</option><option value="day_du">Bản đầy đủ — giữ nguyên dữ liệu nguồn</option></select></label>
+      <div class="privacy-note"><strong>Lưu ý về bản ẩn danh</strong><p>Bản ẩn danh đã bỏ ngày âm dương lịch, giờ sinh và tứ trụ. Vị trí sao và can chi các cung vẫn có thể giúp suy ngược năm sinh. Không coi đây là ẩn danh tuyệt đối.</p></div>
       <button class="button button-gold" type="submit">Tạo và tải tệp <span>⇩</span></button>
     </form>
   </article>
