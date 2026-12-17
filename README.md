@@ -14,3 +14,18 @@ Kho công khai chứa toàn bộ hồ sơ dự án, gồm cả dữ liệu sinh 
 | `phan_mem/` | Báo cáo khảo sát mã nguồn mở (Giai đoạn 1–2). |
 
 Nguyên tắc: phần mềm không tích hợp AI, chạy cục bộ; nội dung huyền học chỉ mang tính tham khảo.
+
+
+## Khởi động phần mềm (Windows)
+
+Ứng dụng nền tảng 0.1.0 đã được tạo trong `phan_mem/ung_dung/`.
+
+1. Mở Visual Studio hoặc VS Code và clone repository này.
+2. Pull nhánh `main` để lấy bản mới nhất.
+3. Cài Python 3.10 trở lên.
+4. Nhấp đúp `Mo_phan_mem.cmd` ở thư mục gốc.
+5. Ứng dụng tự tạo môi trường ảo, cài Flask và mở tại `http://127.0.0.1:8765`.
+
+Hiện có: tổng quan hồ sơ, sơ đồ 12 cung, nhật ký sự kiện SQLite, xuất JSON/Markdown và kiểm tra toàn vẹn dữ liệu gốc. Các phân hệ đại vận/tiểu hạn, Bát Tự, lịch pháp và xuất DOCX/PDF/Excel vẫn đang trong lộ trình, chưa được công bố là hoàn thành.
+
+Dữ liệu cá nhân phát sinh trong `phan_mem/du_lieu/` và `phan_mem/xuat_ban/` không được đưa lên Git.
