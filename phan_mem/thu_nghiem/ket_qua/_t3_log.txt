@@ -1,0 +1,282 @@
+{
+ "la_so_that": {
+  "05:00": {
+   "tu_tru_lop_dem": [
+    "戊寅",
+    "壬戌",
+    "乙巳",
+    "己卯"
+   ],
+   "tyme4py_tu_tru": "戊寅 壬戌 乙巳 己卯",
+   "lunar_python_khoi_van": "4 năm 6 tháng 25 ngày 16 giờ → 2003-05-20",
+   "tyme4py_khoi_van": {
+    "mặc định": "4 năm 6 tháng 25 ngày → 2003-05-20",
+    "phái 1": "4 năm 6 tháng 20 ngày → 2003-05-15",
+    "phái 2": "4 năm 6 tháng 25 ngày → 2003-05-20",
+    "Trung Quốc 95": "4 năm 6 tháng 25 ngày → 2003-05-20"
+   }
+  },
+  "05:59": {
+   "tu_tru_lop_dem": [
+    "戊寅",
+    "壬戌",
+    "乙巳",
+    "己卯"
+   ],
+   "tyme4py_tu_tru": "戊寅 壬戌 乙巳 己卯",
+   "lunar_python_khoi_van": "4 năm 6 tháng 20 ngày 18 giờ → 2003-05-16",
+   "tyme4py_khoi_van": {
+    "mặc định": "4 năm 6 tháng 20 ngày → 2003-05-16",
+    "phái 1": "4 năm 6 tháng 20 ngày → 2003-05-15",
+    "phái 2": "4 năm 6 tháng 20 ngày → 2003-05-16",
+    "Trung Quốc 95": "4 năm 6 tháng 20 ngày → 2003-05-15"
+   }
+  },
+  "06:59": {
+   "tu_tru_lop_dem": [
+    "戊寅",
+    "壬戌",
+    "乙巳",
+    "己卯"
+   ],
+   "tyme4py_tu_tru": "戊寅 壬戌 乙巳 己卯",
+   "lunar_python_khoi_van": "4 năm 6 tháng 15 ngày 18 giờ → 2003-05-11",
+   "tyme4py_khoi_van": {
+    "mặc định": "4 năm 6 tháng 15 ngày → 2003-05-11",
+    "phái 1": "4 năm 6 tháng 10 ngày → 2003-05-05",
+    "phái 2": "4 năm 6 tháng 15 ngày → 2003-05-11",
+    "Trung Quốc 95": "4 năm 6 tháng 15 ngày → 2003-05-10"
+   }
+  }
+ },
+ "lap_dong_1998_lunar_python_gio_BK": "1998-11-07 23:08:23",
+ "giai_doan_I_ghi": {
+  "tu_tru": "Mậu Dần / Nhâm Tuất / Ất Tỵ / Kỷ Mão",
+  "khoi_van": "thuận, khoảng 4 năm 6,7–6,8 tháng (khoảng 16–21/05/2003)"
+ },
+ "lop_dem_tiet_khi": {
+  "so_ca": 720,
+  "nhap_tho_sai_tru_thang_hoac_nam": 720,
+  "mau": [
+   {
+    "gio_VN": "1983-01-06 05:18:00",
+    "dung": [
+     "壬戌",
+     "癸丑"
+    ],
+    "nhap_tho": [
+     "壬戌",
+     "壬子"
+    ]
+   },
+   {
+    "gio_VN": "1983-02-04 16:59:00",
+    "dung": [
+     "癸亥",
+     "甲寅"
+    ],
+    "nhap_tho": [
+     "壬戌",
+     "癸丑"
+    ]
+   },
+   {
+    "gio_VN": "1983-03-06 11:07:00",
+    "dung": [
+     "癸亥",
+     "乙卯"
+    ],
+    "nhap_tho": [
+     "癸亥",
+     "甲寅"
+    ]
+   },
+   {
+    "gio_VN": "1983-04-05 16:04:00",
+    "dung": [
+     "癸亥",
+     "丙辰"
+    ],
+    "nhap_tho": [
+     "癸亥",
+     "乙卯"
+    ]
+   },
+   {
+    "gio_VN": "1983-05-06 09:30:00",
+    "dung": [
+     "癸亥",
+     "丁巳"
+    ],
+    "nhap_tho": [
+     "癸亥",
+     "丙辰"
+    ]
+   }
+  ],
+  "ty_le_ngau_nhien_uoc_tinh": "12 lần giao tiết × 1 giờ / 8766 giờ ≈ 0,14% số giờ sinh"
+ },
+ "lunar_python_vs_tyme4py": {
+  "khop": 2855,
+  "lech": 0,
+  "mau": []
+ },
+ "gio_ty_muon_2000-01-01_23:30": {
+  "lunar_python_phai_1 (đổi ngày lúc 23h)": [
+   "己未",
+   "甲子"
+  ],
+  "lunar_python_phai_2 (đổi ngày lúc 0h)": [
+   "戊午",
+   "甲子"
+  ],
+  "tyme4py_mac_dinh": "己卯 丙子 己未 甲子"
+ },
+ "luc_hao_najia": {
+  "乾为天": {
+   "najia": {
+    "ten": "乾为天",
+    "cung": "乾",
+    "the_ung": [
+     6,
+     3
+    ],
+    "luc_than": [
+     "子孙",
+     "妻财",
+     "父母",
+     "官鬼",
+     "兄弟",
+     "父母"
+    ],
+    "nap_giap": [
+     "甲子水",
+     "甲寅木",
+     "甲辰土",
+     "壬午火",
+     "壬申金",
+     "壬戌土"
+    ]
+   },
+   "khop": {
+    "ten": true,
+    "cung": true,
+    "the_ung": true,
+    "luc_than": true
+   }
+  },
+  "坤为地": {
+   "najia": {
+    "ten": "坤为地",
+    "cung": "坤",
+    "the_ung": [
+     6,
+     3
+    ],
+    "luc_than": [
+     "兄弟",
+     "父母",
+     "官鬼",
+     "兄弟",
+     "妻财",
+     "子孙"
+    ],
+    "nap_giap": [
+     "乙未土",
+     "乙巳火",
+     "乙卯木",
+     "癸丑土",
+     "癸亥水",
+     "癸酉金"
+    ]
+   },
+   "khop": {
+    "ten": true,
+    "cung": true,
+    "the_ung": true,
+    "luc_than": true
+   }
+  },
+  "天风姤": {
+   "najia": {
+    "ten": "天风姤",
+    "cung": "乾",
+    "the_ung": [
+     1,
+     4
+    ],
+    "luc_than": [
+     "父母",
+     "子孙",
+     "兄弟",
+     "官鬼",
+     "兄弟",
+     "父母"
+    ],
+    "nap_giap": [
+     "辛丑土",
+     "辛亥水",
+     "辛酉金",
+     "壬午火",
+     "壬申金",
+     "壬戌土"
+    ]
+   },
+   "khop": {
+    "ten": true,
+    "cung": true,
+    "the_ung": true,
+    "luc_than": true
+   }
+  },
+  "地天泰": {
+   "najia": {
+    "ten": "地天泰",
+    "cung": "坤",
+    "the_ung": [
+     3,
+     6
+    ],
+    "luc_than": [
+     "妻财",
+     "官鬼",
+     "兄弟",
+     "兄弟",
+     "妻财",
+     "子孙"
+    ],
+    "nap_giap": [
+     "甲子水",
+     "甲寅木",
+     "甲辰土",
+     "癸丑土",
+     "癸亥水",
+     "癸酉金"
+    ]
+   },
+   "khop": {
+    "ten": true,
+    "cung": true,
+    "the_ung": true,
+    "luc_than": true
+   }
+  },
+  "luc_than_theo_ngay": {
+   "ngay": "甲戌",
+   "luc_thu_hao_1_den_6": [
+    "青龙",
+    "朱雀",
+    "勾陈",
+    "螣蛇",
+    "白虎",
+    "玄武"
+   ],
+   "tuan_khong": "申酉",
+   "hao_dong": [
+    1,
+    4
+   ],
+   "que_bien": "泽雷随"
+  }
+ }
+}

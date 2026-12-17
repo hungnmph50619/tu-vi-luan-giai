@@ -1,0 +1,497 @@
+iztro 1394 la so
+{
+"so_la_so": 697,
+"tong_truong_so_sanh": {
+"am": 677,
+"menh": 677,
+"than": 677,
+"cuc": 677,
+"tử vi": 677,
+"thiên cơ": 677,
+"thái dương": 677,
+"vũ khúc": 677,
+"thiên đồng": 677,
+"liêm trinh": 677,
+"thiên phủ": 677,
+"thái âm": 677,
+"tham lang": 677,
+"cự môn": 677,
+"thiên tướng": 677,
+"thiên lương": 677,
+"thất sát": 677,
+"phá quân": 677,
+"lộc tồn": 677,
+"kình dương": 677,
+"đà la": 677,
+"thiên khôi": 677,
+"thiên việt": 677,
+"văn xương": 677,
+"văn khúc": 677,
+"tả phù": 677,
+"hữu bật": 677,
+"hỏa tinh": 677,
+"linh tinh": 677,
+"địa không": 677,
+"địa kiếp": 677,
+"thiên mã": 677,
+"hóa lộc": 677,
+"hóa quyền": 677,
+"hóa khoa": 677,
+"hóa kỵ": 677,
+"tuan": 677,
+"triet": 677
+},
+"lech_lasotuvi_vs_iztro_duong_lich": {
+"thiên khôi": 304,
+"thiên việt": 304,
+"linh tinh": 386,
+"tuan": 677,
+"triet": 677,
+"am": 65,
+"menh": 33,
+"than": 33,
+"cuc": 27,
+"tử vi": 48,
+"thiên cơ": 48,
+"thái dương": 48,
+"vũ khúc": 48,
+"thiên đồng": 48,
+"liêm trinh": 48,
+"thiên phủ": 48,
+"thái âm": 48,
+"tham lang": 48,
+"cự môn": 48,
+"thiên tướng": 48,
+"thiên lương": 48,
+"thất sát": 48,
+"phá quân": 48,
+"lộc tồn": 25,
+"kình dương": 25,
+"đà la": 25,
+"tả phù": 33,
+"hữu bật": 33,
+"hỏa tinh": 392,
+"thiên mã": 25,
+"hóa quyền": 46,
+"hóa khoa": 171,
+"hóa kỵ": 126,
+"hóa lộc": 50
+},
+"lech_lasotuvi_vs_iztro_am_lich_VN": {
+"thiên khôi": 295,
+"thiên việt": 295,
+"linh tinh": 374,
+"hỏa tinh": 376,
+"LỖI": 4,
+"hóa khoa": 138,
+"hóa kỵ": 87,
+"am": 6
+},
+"lech_theo_can_nam (iztro âm VN)": {
+"thiên khôi": {
+"Mậu": 67,
+"Đinh": 68,
+"Canh": 106,
+"Nhâm": 54
+},
+"thiên việt": {
+"Mậu": 67,
+"Đinh": 68,
+"Canh": 106,
+"Nhâm": 54
+},
+"linh tinh": {
+"Mậu": 32,
+"Ất": 43,
+"Quý": 55,
+"Đinh": 53,
+"Kỷ": 54,
+"Canh": 21,
+"Bính": 23,
+"Nhâm": 24,
+"Giáp": 19,
+"Tân": 50
+},
+"hỏa tinh": {
+"Ất": 42,
+"Quý": 59,
+"Đinh": 49,
+"Kỷ": 50,
+"Tân": 44,
+"Giáp": 27,
+"Canh": 33,
+"Mậu": 19,
+"Nhâm": 22,
+"Bính": 31
+},
+"hóa khoa": {
+"Canh": 87,
+"Nhâm": 51
+},
+"hóa kỵ": {
+"Canh": 87
+},
+"am": {
+"Canh": 4,
+"Đinh": 1,
+"Mậu": 1
+}
+},
+"mau_lech": {
+"iztro_duong|thiên khôi": [
+{
+"ngay": "1998-10-25",
+"gio": 3,
+"nam": true,
+"lasotuvi": [
+"Mùi"
+],
+"iztro": [
+"Sửu"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": true,
+"lasotuvi": [
+"Tý"
+],
+"iztro": [
+"Sửu"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": false,
+"lasotuvi": [
+"Tý"
+],
+"iztro": [
+"Sửu"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 6,
+"nam": true,
+"lasotuvi": [
+"Tý"
+],
+"iztro": [
+"Sửu"
+]
+}
+],
+"iztro_duong|thiên việt": [
+{
+"ngay": "1998-10-25",
+"gio": 3,
+"nam": true,
+"lasotuvi": [
+"Sửu"
+],
+"iztro": [
+"Mùi"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": true,
+"lasotuvi": [
+"Thân"
+],
+"iztro": [
+"Mùi"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": false,
+"lasotuvi": [
+"Thân"
+],
+"iztro": [
+"Mùi"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 6,
+"nam": true,
+"lasotuvi": [
+"Thân"
+],
+"iztro": [
+"Mùi"
+]
+}
+],
+"iztro_duong|linh tinh": [
+{
+"ngay": "1998-10-25",
+"gio": 3,
+"nam": true,
+"lasotuvi": [
+"Tý"
+],
+"iztro": [
+"Ngọ"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": true,
+"lasotuvi": [
+"Mão"
+],
+"iztro": [
+"Tuất"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": false,
+"lasotuvi": [
+"Mão"
+],
+"iztro": [
+"Tuất"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 6,
+"nam": true,
+"lasotuvi": [
+"Dậu"
+],
+"iztro": [
+"Thìn"
+]
+}
+],
+"iztro_duong|tuan": [
+{
+"ngay": "1998-10-25",
+"gio": 3,
+"nam": true,
+"lasotuvi": [
+"Dậu",
+"Thân"
+],
+"iztro": [
+"Thân"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": true,
+"lasotuvi": [
+"Hợi",
+"Tuất"
+],
+"iztro": [
+"Tuất"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": false,
+"lasotuvi": [
+"Hợi",
+"Tuất"
+],
+"iztro": [
+"Tuất"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 6,
+"nam": true,
+"lasotuvi": [
+"Hợi",
+"Tuất"
+],
+"iztro": [
+"Tuất"
+]
+}
+],
+"iztro_duong|triet": [
+{
+"ngay": "1998-10-25",
+"gio": 3,
+"nam": true,
+"lasotuvi": [
+"Sửu",
+"Tý"
+],
+"iztro": [
+"Tý"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": true,
+"lasotuvi": [
+"Mùi",
+"Ngọ"
+],
+"iztro": [
+"Thân"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": false,
+"lasotuvi": [
+"Mùi",
+"Ngọ"
+],
+"iztro": [
+"Thân"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 6,
+"nam": true,
+"lasotuvi": [
+"Mùi",
+"Ngọ"
+],
+"iztro": [
+"Thân"
+]
+}
+],
+"iztro_am_VN|thiên khôi": [
+{
+"ngay": "1998-10-25",
+"gio": 3,
+"nam": true,
+"lasotuvi": [
+"Mùi"
+],
+"iztro": [
+"Sửu"
+]
+},
+{
+"ngay": "2007-02-17",
+"gio": 0,
+"nam": true,
+"lasotuvi": [
+"Dậu"
+],
+"iztro": [
+"Hợi"
+]
+},
+{
+"ngay": "2007-02-17",
+"gio": 0,
+"nam": false,
+"lasotuvi": [
+"Dậu"
+],
+"iztro": [
+"Hợi"
+]
+},
+{
+"ngay": "2007-02-17",
+"gio": 6,
+"nam": true,
+"lasotuvi": [
+"Dậu"
+],
+"iztro": [
+"Hợi"
+]
+}
+],
+"iztro_am_VN|thiên việt": [
+{
+"ngay": "1998-10-25",
+"gio": 3,
+"nam": true,
+"lasotuvi": [
+"Sửu"
+],
+"iztro": [
+"Mùi"
+]
+},
+{
+"ngay": "2007-02-17",
+"gio": 0,
+"nam": true,
+"lasotuvi": [
+"Hợi"
+],
+"iztro": [
+"Dậu"
+]
+},
+{
+"ngay": "2007-02-17",
+"gio": 0,
+"nam": false,
+"lasotuvi": [
+"Hợi"
+],
+"iztro": [
+"Dậu"
+]
+},
+{
+"ngay": "2007-02-17",
+"gio": 6,
+"nam": true,
+"lasotuvi": [
+"Hợi"
+],
+"iztro": [
+"Dậu"
+]
+}
+],
+"iztro_am_VN|linh tinh": [
+{
+"ngay": "1998-10-25",
+"gio": 3,
+"nam": true,
+"lasotuvi": [
+"Tý"
+],
+"iztro": [
+"Ngọ"
+]
+},
+{
+"ngay": "1985-01-21",
+"gio": 0,
+"nam": true,
+"lasotuvi": [
+"Mão"
+],
+"iz
+iztro JS vs py: 677 0 []
+lasotuvi 113 105 thiếu: ['quan phủ'] 
+lệch: [('thai', ['Tý'], ['Sửu']), ('dưỡng', ['Sửu'], ['Tý']), ('thiên khôi', ['Sửu'], ['Mùi']), ('thiên giải', ['Thìn'], ['Tý']), ('quan phù', ['Ngọ'], ['Thìn', 'Ngọ']), ('thiên việt', ['Mùi'], ['Sửu']), ('phá toái', ['Dậu'], ['Tỵ'])]
+iztro 113 84 thiếu: ['quốc ấn', 'trực phù', 'thái tuế', 'thiếu dương', 'đào hoa', 'địa giải', 'thiên giải', 'thiên la', 'lưu hà', 'thiếu âm', 'tử phù', 'tuế phá', 'văn tinh', 'thiên y', 'đẩu quân', 'đường phù', 'địa võng', 'kiếp sát', 'phúc đức'] 
+lệch: [('linh tinh', ['Tý'], ['Ngọ']), ('bệnh phù', ['Sửu'], ['Sửu', 'Sửu']), ('đại hao', ['Dần'], ['Dần', 'Thân']), ('thiên quý', ['Mão'], ['Hợi']), ('giải thần', ['Thân'], ['Thìn']), ('tiểu hao', ['Thân'], ['Mùi', 'Thân']), ('phi liêm', ['Hợi'], ['Tuất', 'Hợi']), ('thiên đức', ['Hợi'], ['Hợi', 'Hợi']), ('tuần', ['Thân', 'Dậu'], ['Thân']), ('triệt', ['Tý', 'Sửu'], ['Tý'])]
+độ sáng: [['thiên lương', 'Đ', 'Đ', 'V'], ['văn xương', 'Đ', 'Đ', 'L'], ['văn khúc', 'Đ', 'Đ', 'V'], ['thất sát', 'M', 'M', 'M'], ['địa không', 'Đ', 'Đ', '—'], ['tiểu hao', 'Đ', 'Đ', '—'], ['thiên đồng', 'H', 'H', 'B'], ['thiên diêu', 'Đ', 'Đ', '—'], ['vũ khúc', 'M', 'M', 'M'], ['thái dương', 'H', 'H', 'H'], ['phá quân', 'M', 'M', 'M'], ['linh tinh', 'H', 'H', 'M'], ['thiên cơ', 'Đ', 'Đ', 'H'], ['tử vi', 'M', 'M', 'V'], ['thiên phủ', 'M', '—', 'M'], ['địa kiếp', 'Đ', 'Đ', '—'], ['đại hao', 'Đ', 'Đ', '—'], ['thái âm', 'H', 'H', 'H'], ['tham lang', 'V', 'V', 'M'], ['hỏa tinh', 'Đ', 'Đ', 'H'], ['đà la', 'Đ', 'Đ', 'M'], ['cự môn', 'H', 'H', 'V'], ['liêm trinh', 'V', 'V', 'B'], ['thiên tướng', 'V', 'V', 'M'], ['kình dương', 'H', 'H', 'H']]
+sao chỉ thư viện có: {'lasotuvi': [], 'iztro': ['hàm trì', 'hối khí', 'không vong', 'niên giải', 'quán tác', 'thiên nguyệt', 'thiên vu', 'tuế kiện', 'âm sát']}
