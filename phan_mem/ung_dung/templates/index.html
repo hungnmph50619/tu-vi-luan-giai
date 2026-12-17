@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Tổng quan · Luận giải vận trình{% endblock %}
+{% block heading %}Tổng quan{% endblock %}
+{% block content %}
+<section class="welcome-panel"><div><div class="eyebrow gold">HỒ SƠ LÁ SỐ ĐÃ KIỂM TOÁN</div><h2>Không gian nghiên cứu<br><em>Tử Vi và vận trình</em></h2><p>Ứng dụng đọc dữ liệu lá số gốc ở chế độ chỉ đọc, quản lý nhật ký sự kiện và xuất dữ liệu để bạn tự phân tích bằng công cụ bên ngoài.</p><a class="button button-gold" href="{{ url_for('la_so') }}">Mở lá số <span>→</span></a></div><div class="welcome-seal"><span>命</span><small>AN · MINH · CHÍNH</small></div></section>
+<section class="stats-grid">
+  <article class="stat-card"><span class="stat-label">SỐ CUNG</span><strong>{{ palace_count }}</strong><small>12 cung trong lá số gốc</small></article>
+  <article class="stat-card"><span class="stat-label">SỐ SAO ĐƯỢC HIỂN THỊ</span><strong>{{ star_count }}</strong><small>Chính tinh, Tứ Hóa, sát tinh, phụ tinh</small></article>
+  <article class="stat-card"><span class="stat-label">NGUỒN DỮ LIỆU</span><strong class="stat-word">ĐÃ KIỂM TRA</strong><small>Đối chiếu mã Git của repository</small></article>
+</section>
+<section class="content-grid">
+  <article class="panel"><div class="panel-heading"><div><span class="eyebrow">THÔNG TIN ĐƯƠNG SỐ</span><h3>Hồ sơ lá số gốc</h3></div><span class="pill">Chỉ đọc</span></div><div class="info-list">{% for label, value in info.items() %}<div class="info-row"><span>{{ label }}</span><strong>{{ value }}</strong></div>{% endfor %}</div></article>
+  <article class="panel panel-dark"><span class="eyebrow gold">NGUYÊN TẮC DỮ LIỆU</span><h3>Giữ nguyên bản gốc</h3><p>Phần mềm không an lại sao và không ghi vào thư mục <code>du_lieu_goc</code>. Mỗi lần đọc, hệ thống kiểm tra mã Git của dữ liệu trước khi hiển thị.</p><div class="integrity-row"><span class="status-dot"></span><span>la_so_hien_thi.json</span><b>OK</b></div><div class="hash">{{ display_hash }}</div><div class="integrity-row"><span class="status-dot"></span><span>Tu_vi_du_lieu_goc.json</span><b>OK</b></div><div class="hash">{{ raw_hash }}</div></article>
+</section>
+<section class="panel roadmap-panel"><div class="panel-heading"><div><span class="eyebrow">LỘ TRÌNH PHÁT TRIỂN</span><h3>Các phân hệ</h3></div><span class="pill">Đang xây dựng</span></div>
+  <div class="module-list">
+    <div class="module-item ready"><span class="module-icon">✓</span><div><strong>Đọc và hiển thị lá số Tử Vi</strong><small>Đang hoạt động · dữ liệu gốc chỉ đọc</small></div><span class="module-state">MVP 0.1</span></div>
+    <div class="module-item ready"><span class="module-icon">✓</span><div><strong>Nhật ký sự kiện cục bộ</strong><small>Lưu trong SQLite trên máy tính</small></div><span class="module-state">MVP 0.1</span></div>
+    <div class="module-item ready"><span class="module-icon">✓</span><div><strong>Xuất JSON và Markdown</strong><small>Có lựa chọn bản đầy đủ hoặc ẩn danh</small></div><span class="module-state">MVP 0.1</span></div>
+    <div class="module-item"><span class="module-icon">○</span><div><strong>Tổng quan 0–85 tuổi, đại vận và tiểu hạn</strong><small>Chờ hoàn thiện bộ tính và đối chiếu kiểm toán</small></div><span class="module-state muted">Tiếp theo</span></div>
+    <div class="module-item"><span class="module-icon">○</span><div><strong>Bát Tự, lịch pháp và bộ xuất DOCX/PDF/Excel</strong><small>Triển khai theo từng giai đoạn đã thiết kế</small></div><span class="module-state muted">Lộ trình</span></div>
+  </div>
+</section>
+{% endblock %}

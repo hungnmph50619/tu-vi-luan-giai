@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Luận giải vận trình{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="{{ url_for('index') }}"><span class="brand-mark">紫</span><span><strong>LUẬN GIẢI</strong><small>VẬN TRÌNH</small></span></a>
+      <div class="side-caption">KHÔNG GIAN NGHIÊN CỨU</div>
+      <nav class="nav">
+        <a class="{% if request.endpoint == 'index' %}active{% endif %}" href="{{ url_for('index') }}"><span>⌂</span>Tổng quan</a>
+        <a class="{% if request.endpoint == 'la_so' %}active{% endif %}" href="{{ url_for('la_so') }}"><span>✧</span>Lá số Tử Vi</a>
+        <a class="{% if request.endpoint == 'nhat_ky' %}active{% endif %}" href="{{ url_for('nhat_ky') }}"><span>▤</span>Nhật ký sự kiện</a>
+        <a class="{% if request.endpoint == 'xuat' %}active{% endif %}" href="{{ url_for('xuat') }}"><span>⇧</span>Xuất dữ liệu</a>
+      </nav>
+      <div class="sidebar-bottom"><span class="status-dot"></span><span>Chạy cục bộ · 127.0.0.1</span></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">PHẦN MỀM CÁ NHÂN</span><h1>{% block heading %}Tổng quan{% endblock %}</h1></div><div class="topbar-tag"><span class="status-dot"></span> Dữ liệu lưu trên máy</div></header>
+      {% with messages = get_flashed_messages(with_categories=true) %}
+        {% if messages %}<div class="flash-list">{% for category, message in messages %}<div class="flash {{ category }}">{{ message }}</div>{% endfor %}</div>{% endif %}
+      {% endwith %}
+      {% block content %}{% endblock %}
+      <footer class="footer">{{ disclaimer }} <span>Phiên bản nền tảng 0.1.0</span></footer>
+    </main>
+  </div>
+</body>
+</html>

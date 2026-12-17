@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Lá số Tử Vi · Luận giải vận trình{% endblock %}
+{% block heading %}Lá số Tử Vi{% endblock %}
+{% block content %}
+<section class="page-intro"><div><span class="eyebrow">DỮ LIỆU ĐÃ KIỂM TOÁN</span><h2>Sơ đồ mười hai cung</h2><p>Hiển thị nguyên trạng theo tệp la_so_hien_thi.json. Không tự an lại sao.</p></div><a class="button button-outline" href="{{ url_for('xuat') }}">Xuất dữ liệu <span>⇧</span></a></section>
+<section class="chart-frame"><div class="chart-grid">
+  {% set positions = {'Tỵ':'p-ty','Ngọ':'p-ngo','Mùi':'p-mui','Thân':'p-than','Dậu':'p-dau','Tuất':'p-tuat','Hợi':'p-hoi','Tý':'p-tyy','Sửu':'p-suu','Dần':'p-dan','Mão':'p-mao','Thìn':'p-thin'} %}
+  {% for branch, palace in palaces.items() %}
+  <article class="palace-card {{ positions.get(branch, '') }} {% if palace.get('la_menh') %}is-menh{% endif %} {% if palace.get('la_than') %}is-than{% endif %}">
+    <div class="palace-top"><span class="branch">{{ branch }}</span><span class="palace-name">{{ palace.get('cung','') }}</span></div>
+    <div class="can-chi">{{ palace.get('can_chi','') }}</div>
+    <div class="star-group primary">{% for star in palace.get('chinh_tinh', []) %}<span class="star-name">{{ star.get('ten') }}{% if star.get('do_sang') %}<i>{{ star.get('do_sang') }}</i>{% endif %}</span>{% endfor %}</div>
+    {% if palace.get('tu_hoa') %}<div class="star-group transform">{% for star in palace.get('tu_hoa', []) %}<span>{{ star.get('ten') }}</span>{% endfor %}</div>{% endif %}
+    {% if palace.get('sat_tinh') %}<div class="star-group malefic">{% for star in palace.get('sat_tinh', []) %}<span>{{ star.get('ten') }}{% if star.get('do_sang') %} ({{ star.get('do_sang') }}){% endif %}</span>{% endfor %}</div>{% endif %}
+    {% if palace.get('phu_tinh') %}<div class="star-group minor">{% for star in palace.get('phu_tinh', []) %}<span>{{ star.get('ten') }}</span>{% endfor %}</div>{% endif %}
+    <div class="palace-bottom"><span>{{ palace.get('trang_sinh','') }}</span><span>{{ palace.get('tuan_triet','') }}</span></div>
+    {% if palace.get('la_menh') %}<span class="corner-tag">MỆNH</span>{% endif %}{% if palace.get('la_than') %}<span class="corner-tag than-tag">THÂN</span>{% endif %}
+  </article>
+  {% endfor %}
+  <div class="chart-center"><div class="center-seal">命</div><strong>LÁ SỐ TỬ VI</strong><span>Nam phái Việt Nam</span><div class="center-divider"></div><small>{{ info.get('Âm lịch','') }}</small><small>{{ info.get('Tứ trụ','') }}</small><small>{{ info.get('Bản mệnh','') }} · {{ info.get('Cục','') }}</small><small>{{ info.get('Mệnh · Thân','') }}</small></div>
+</div></section>
+<section class="legend-row"><span><b class="legend-dot red"></b> Chính tinh</span><span><b class="legend-dot gold-dot"></b> Tứ Hóa</span><span><b class="legend-dot blue"></b> Sát tinh</span><span><b class="legend-dot gray"></b> Phụ tinh</span><span><b class="legend-dot green"></b> Mệnh / Thân</span></section>
+<section class="hash-note"><strong>Kiểm tra dữ liệu:</strong> Hai tệp nguồn đã khớp mã Git. SHA-256 hiển thị: <code>{{ display_hash }}</code></section>
+{% endblock %}

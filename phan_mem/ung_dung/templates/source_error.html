@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Lỗi dữ liệu nguồn{% endblock %}
+{% block heading %}Không thể đọc dữ liệu{% endblock %}
+{% block content %}
+<section class="panel error-panel"><span class="eyebrow">KIỂM TRA TOÀN VẸN</span><h2>Dữ liệu nguồn chưa được xác nhận</h2><p>{{ error }}</p><p>Phần mềm đã dừng đọc lá số để tránh hiển thị dữ liệu không khớp bản gốc trên GitHub. Không có tệp nào bị tự động sửa.</p><a class="button button-outline" href="{{ url_for('index') }}">Thử lại</a></section>
+{% endblock %}

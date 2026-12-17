@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Nhật ký sự kiện · Luận giải vận trình{% endblock %}
+{% block heading %}Nhật ký sự kiện{% endblock %}
+{% block content %}
+<section class="page-intro"><div><span class="eyebrow">SỔ GHI CHÉP CÁ NHÂN</span><h2>Ghi nhận sự kiện thực tế</h2><p>Sự kiện được lưu cục bộ bằng SQLite. Ngày xảy ra và ngày ghi được lưu riêng biệt.</p></div></section>
+<section class="content-grid journal-grid">
+  <article class="panel"><div class="panel-heading"><div><span class="eyebrow">THÊM BẢN GHI</span><h3>Sự kiện mới</h3></div></div>
+    <form method="post" class="form-stack">
+      <label>Ngày xảy ra<input type="date" name="ngay_su_kien" value="{{ today }}" required></label>
+      <label>Lĩnh vực<select name="linh_vuc" required><option value="">Chọn lĩnh vực</option><option>Công việc</option><option>Tài chính</option><option>Gia đình</option><option>Tình cảm</option><option>Sức khỏe</option><option>Học tập</option><option>Đi lại</option><option>Khác</option></select></label>
+      <label>Mức độ<select name="muc_do"><option>Nhẹ</option><option selected>Vừa</option><option>Đáng kể</option><option>Rất đáng kể</option></select></label>
+      <label>Mô tả<textarea name="mo_ta" rows="5" maxlength="2000" placeholder="Ghi sự kiện thực tế..." required></textarea></label>
+      <button class="button button-gold" type="submit">Lưu sự kiện <span>→</span></button>
+    </form>
+  </article>
+  <article class="panel"><div class="panel-heading"><div><span class="eyebrow">LỊCH SỬ</span><h3>{{ events|length }} sự kiện đã ghi</h3></div></div>
+    {% if events %}<div class="event-list">{% for event in events %}<div class="event-card"><div class="event-date">{{ event['ngay_su_kien'] }}</div><div class="event-body"><div class="event-meta"><strong>{{ event['linh_vuc'] }}</strong><span>{{ event['muc_do'] }}</span></div><p>{{ event['mo_ta'] }}</p><small>Ngày ghi: {{ event['ngay_ghi'][:10] }}</small></div></div>{% endfor %}</div>
+    {% else %}<div class="empty-state"><span>▤</span><strong>Chưa có sự kiện</strong><p>Những ghi chép của bạn sẽ xuất hiện tại đây.</p></div>{% endif %}
+  </article>
+</section>
+{% endblock %}

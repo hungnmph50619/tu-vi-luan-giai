@@ -1,5 +1,15 @@
-# thư viện cài tự động, tạo lại bằng npm install
 node_modules/
-# file khóa tạm của Word
 ~$*
 *.tmp
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+phan_mem/du_lieu/
+phan_mem/sao_luu/
+phan_mem/xuat_ban/
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db
